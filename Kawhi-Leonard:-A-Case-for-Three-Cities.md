@@ -2,6 +2,7 @@ Kawhi Leonard is headlining the 2019 free agency class (along with Kyrie, Klay, 
 ## Denver Nuggets 
 
 #### 2019 Summer Cap Outlook  
+
 |Player |2019 Cap Hit  |
 |--|--|
 |Paul Millsap | $30,500,00 (Team Option)
@@ -18,8 +19,33 @@ Kawhi Leonard is headlining the 2019 free agency class (along with Kyrie, Klay, 
 |Jarred Vanderbilt | $1,663,861  |
 | Team Total | $121,152,959
 
-The estimated cap for 2019-2020 is $109,000,000 so I will use this as a benchmark until a more accurate number is released. Kawhi, as a player with 8 years of service, but extremely likely yo 
+The estimated cap for 2019-2020 is $109,000,000 so I will use this as a benchmark until a more accurate number is released. Kawhi, as a player with 8 years of service, and ineligible for the Designated Player rule, will receive an estimated $32,700,000 (30% of the salary cap) in 2019 with 5% raises for a total of $140,610,000 over 4 years. This means that a non-Birds rights team has to have about $76,300,000 in space to sign Kawhi (not accounting for sign and trades). 
 
-## Milwaukee Bucks
+#### Steps to Sign Kawhi
 
-## Portland Trailblazers
+ 1. Decline option on Paul Millsap. Millsap, though integral to the success of the Nuggets over the past two years, has clearly taken a few steps back and isn't worth 30 million regardless of signing Kawhi or not. This now sets the cap at **$90,652,959**. 
+
+ 2. Trade Will Barton. While Barton has indeed struggled (partially due to injuries this year), he's still an effective double digit scoring wing off the bench on a very reasonable contract. Contending teams that strike out on top tier swingmen should jump at the chance to get Barton on the cheap, like the Lakers, Wizards, or Jazz. A first is probably off the table but a couple seconds or an inexpensive rookie seems fair. Cap is now at **77,692,959**.
+
+3. Release Jarred Vanderbilt. His salary for 2019-20 is not guaranteed and he was not a part of the rotation or part of the future for the Nuggets this season. He was probably going to get cut anyways. Denver does not have a current first round pick so there is no draftee cap hold. Current cap: **76,029,098**.
+
+4. Release all cap holds on Trey Lyles, Isaiah Thomas, and Tyler Lydon. By renouncing these three impending free agents, there will be 0 cap holds on the the Nuggets cap sheet. Cap remains at **76,029,098**.
+
+5. Sign Kawhi into space.
+
+#### Roster Outlook 2019-20
+
+
+|Position| Starter |Backup|
+|--|--|--|
+| PG |Jamal Murray  |Monte Morris
+| SG |Gary Harris  |Malik Beasley
+|SF  |Kawhi Leonard  |Torrey Craig
+| PF |Michael Porter Jr.  | Juan Hernangomez
+|C  |Nikola Jokic  |Mason Plumlee
+
+So in order to sign Leonard, the Nuggets clearly did not sacrifice much depth, as do many other teams who sign a star player. Their entire core, save Millsap, is intact, and Kawhi is a massive upgrade on Millsap. Trading an important rotational piece (Barton) was necessary but not devastating. Kawhi should play small forward and Craig may have outplayed Barton this season anyways. The power forward position is a bit cloudy at the moment, as Porter Jr. is slotted to return next season and his talent level should make him an instant starter. However, if he is indeed not ready for a starting spot on a contending team, the Nuggets can easily slide either Leonard or Craig down to the 4 spot, which both already do in certain lineups, or go big with a Hernangomez-Jokic or Plumlee-Jokic lineup against bigger teams. Overall, this is a solid 8-9 man rotation, depending on Porter Jr.'s return and could even expand to 10 if Hernangomez makes strides.
+
+#### Why should Kawhi choose the Nuggets?
+
+The Nuggets already shocked the NBA world when they convinced Paul Millsap two years ago to buy into their system and join the project. This year, they pushed the Warriors for the 1 seed all season and have a very solid shot at the Western Conference Finals. Going to the West might deter Kawhi, having seen what the meat grinder did to Lebron's Lakers this past year. But depending on where Durant, Butler, and Irving go, the West could be more open than it's been in years. And the Nuggets are about as close to true contention as possible. They have an immensely talented and unselfish star, some great second and third options, and one of the deepest teams in the league. They are only one piece away and Kawhi is the perfect fit. The Nuggets with Kawhi would instantly become top 3 favorites and should push the Warriors (if they keep their core) for 60-65 wins and a title. Denver is a great fit for Kawhi as a city, as the pressure is not high for the team (since the Broncos rule Denver) and Kawhi can keep a low profile. Overall, the Nuggets should get serious about pitching Kawhi and he should definitely give them a shot. 
