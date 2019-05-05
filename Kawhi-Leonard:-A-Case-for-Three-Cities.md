@@ -20,6 +20,6 @@ Kawhi Leonard is headlining the 2019 free agency class (along with Kyrie, Klay, 
 
 The estimated cap for 2019-2020 is $109,000,000 so I will use this as a benchmark until a more accurate number is released. Kawhi, as a player with 8 years of service, but extremely likely yo 
 
-#### Milwaukee Bucks
+## Milwaukee Bucks
 
-#### Portland Trailblazers
+## Portland Trailblazers
