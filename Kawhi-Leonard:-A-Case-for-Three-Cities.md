@@ -25,11 +25,11 @@ The estimated cap for 2019-2020 is $109,000,000 so I will use this as a benchmar
 
  1. Decline option on Paul Millsap. Millsap, though integral to the success of the Nuggets over the past two years, has clearly taken a few steps back and isn't worth 30 million regardless of signing Kawhi or not. This now sets the cap at **$90,652,959**. 
 
- 2. Trade Will Barton. While Barton has indeed struggled (partially due to injuries this year), he's still an effective double digit scoring wing off the bench on a very reasonable contract. Contending teams that strike out on top tier swingmen should jump at the chance to get Barton on the cheap, like the Lakers, Wizards, or Jazz. A first is probably off the table but a couple seconds or an inexpensive rookie seems fair. Cap is now at **77,692,959**.
+ 2. Trade Will Barton. While Barton has indeed struggled (partially due to injuries this year), he's still an effective double digit scoring wing off the bench on a very reasonable contract. Contending teams that strike out on top tier swingmen should jump at the chance to get Barton on the cheap, like the Lakers, Wizards, or Jazz. A first is probably off the table but a couple seconds or an inexpensive rookie seems fair. Cap is now at **$77,692,959**.
 
-3. Release Jarred Vanderbilt. His salary for 2019-20 is not guaranteed and he was not a part of the rotation or part of the future for the Nuggets this season. He was probably going to get cut anyways. Denver does not have a current first round pick so there is no draftee cap hold. Current cap: **76,029,098**.
+3. Release Jarred Vanderbilt. His salary for 2019-20 is not guaranteed and he was not a part of the rotation or part of the future for the Nuggets this season. He was probably going to get cut anyways. Denver does not have a current first round pick so there is no draftee cap hold. Current cap: **$76,029,098**.
 
-4. Release all cap holds on Trey Lyles, Isaiah Thomas, and Tyler Lydon. By renouncing these three impending free agents, there will be 0 cap holds on the the Nuggets cap sheet. Cap remains at **76,029,098**.
+4. Release all cap holds on Trey Lyles, Isaiah Thomas, and Tyler Lydon. By renouncing these three impending free agents, there will be 0 cap holds on the the Nuggets cap sheet. Cap remains at **$76,029,098**.
 
 5. Sign Kawhi into space.
 
